@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-editor"
+version = "1.0.0"
+description = "Batch image-to-PDF converter with a branded CLI dashboard (one-PDF-per-image or merged multi-page PDF)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kassam Dakhlalah" }]
+keywords = ["pdf", "image", "converter", "pillow", "cli"]
+dependencies = ["pillow>=10.0"]
+
+[project.optional-dependencies]
+ui = ["rich>=13.0"]
+dev = ["pytest>=7.0", "rich>=13.0"]
+
+[project.scripts]
+pdf-editor = "dashboard:main"
+img2pdf = "img_to_pdf:main"
+
+[tool.setuptools]
+py-modules = ["dashboard", "img_to_pdf"]
+
+[tool.pytest.ini_options]
+addopts = "-q"

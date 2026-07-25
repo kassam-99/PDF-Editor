@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.gitignore
+*.log
+output/
+reports/
+.venv/
+venv/
+Dockerfile
+.dockerignore
+LICENSE

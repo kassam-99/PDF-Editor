@@ -1,0 +1,6 @@
+# Core runtime dependency
+pillow>=10.0
+
+# Optional: enables the polished dashboard UI (banner, tables, colored menu).
+# dashboard.py falls back to plain ANSI output if rich is not installed.
+rich>=13.0
